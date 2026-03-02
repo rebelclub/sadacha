@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:weightSum="6"
+    android:gravity="center_vertical"
+    android:minHeight="40dp"
+    android:paddingVertical="2dp"
+    android:background="@drawable/order_item_ripple"
+    android:clickable="true"
+    android:focusable="true">
+
+    <TextView
+        android:id="@+id/tvOrderNum"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="2dp"
+        android:layout_weight="0.65"
+        android:text="123"
+        android:gravity="start|center_vertical"
+        android:textColor="#37474F"
+        android:textStyle="bold"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/tvStol"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="3dp"
+        android:layout_weight="1.6"
+        android:text="Зал-1: 5"
+        android:textColor="#00695C"
+        android:textStyle="bold"
+        android:gravity="start|center_vertical"
+        android:maxLines="2"
+        android:ellipsize="end"
+        android:textSize="14sp"
+        android:minHeight="28dp" />
+
+    <TextView
+        android:id="@+id/tvOtkrit"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="3dp"
+        android:layout_weight="1.0"
+        android:text="12:50"
+        android:gravity="center"
+        android:textColor="#1565C0"
+        android:maxLines="2"
+        android:ellipsize="end"
+        android:textSize="18sp"
+        android:minHeight="28dp" />
+
+    <TextView
+        android:id="@+id/tvZakrit"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="3dp"
+        android:layout_weight="1.0"
+        android:text="18:50"
+        android:gravity="center"
+        android:textColor="#E91E63"
+        android:maxLines="2"
+        android:ellipsize="end"
+        android:textSize="18sp"
+        android:minHeight="28dp"
+        android:layout_marginTop="6dp"
+        android:layout_marginBottom="6dp" />
+
+    <TextView
+        android:id="@+id/tvSumma"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="3dp"
+        android:layout_weight="1.7"
+        android:text="18500"
+        android:gravity="center"
+        android:textColor="#FF6F00"
+        android:textStyle="bold"
+        android:maxLines="2"
+        android:ellipsize="end"
+        android:textSize="18sp"
+        android:minHeight="28dp" />
+
+</LinearLayout>

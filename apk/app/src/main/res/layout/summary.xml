@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F5F5"
+    android:paddingLeft="@dimen/summary_horizontal_padding"
+    android:paddingRight="@dimen/summary_horizontal_padding"
+    android:paddingTop="@dimen/summary_vertical_padding"
+    android:paddingBottom="@dimen/summary_vertical_padding">
+
+    <!-- Title - clean look -->
+    <TextView
+        android:id="@+id/titleTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="left"
+        android:text="Официант: Наргиза"
+        android:layout_marginBottom="4dp"
+        android:paddingLeft="4dp"
+        android:textColor="#1565C0"
+        android:textSize="@dimen/summary_title_text_size"
+        android:textStyle="bold" />
+
+    <!-- Info row - clean look -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:layout_marginTop="0dp"
+        android:orientation="horizontal"
+        android:weightSum="2">
+
+        <TextView
+            android:id="@+id/infoOrdersCount"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginRight="8dp"
+            android:gravity="left"
+            android:paddingLeft="4dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?android:attr/selectableItemBackground"
+            android:text="Всего заказов: 0"
+            android:textColor="#1565C0"
+            android:textAppearance="?android:textAppearanceMedium"
+            android:textSize="@dimen/summary_info_text_size"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/infoOrdersSum"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="left"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?android:attr/selectableItemBackground"
+            android:text="На сумму: 0"
+            android:textColor="#1565C0"
+            android:textAppearance="?android:textAppearanceMedium"
+            android:textSize="@dimen/summary_info_text_size"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp"
+        android:layout_marginTop="0dp"
+        android:orientation="horizontal"
+        android:weightSum="2" >
+
+        <Button
+            android:id="@+id/btnWithMe"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/summary_button_height"
+            android:layout_marginRight="6dp"
+            android:layout_weight="1"
+            android:background="@drawable/btn_saboy"
+            android:stateListAnimator="@null"
+            android:onClick="onClickBtnWithMe"
+            android:text="С Собой"
+            android:textColor="#5D4037"
+            android:textSize="@dimen/summary_button_text_size"
+            android:textStyle="bold"
+            android:textAllCaps="false"
+            android:letterSpacing="0.02"
+            android:visibility="gone"
+            android:enabled="false" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/summary_button_height"
+            android:layout_marginRight="6dp"
+            android:layout_weight="0"
+            android:text="Стол № "
+            android:textColor="#1565C0"
+            android:textSize="@dimen/summary_button_text_size"
+            android:textStyle="bold"
+            android:gravity="center_vertical"
+            android:paddingStart="0dp"
+            android:paddingEnd="0dp" />
+
+        <EditText
+            android:id="@+id/edTableNumber"
+            android:layout_width="70dp"
+            android:layout_height="@dimen/summary_button_height"
+            android:layout_marginRight="8dp"
+            android:layout_weight="0"
+            android:inputType="number"
+            android:maxLength="3"
+            android:textColor="#1565C0"
+            android:textSize="@dimen/summary_button_text_size"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:paddingStart="6dp"
+            android:paddingEnd="6dp"
+            android:background="@drawable/input_field_background"
+            android:elevation="3dp"
+            android:cursorVisible="true"
+            android:importantForAutofill="no" />
+
+        <Button
+            android:id="@+id/newOrderButton"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/summary_button_height"
+            android:layout_marginRight="6dp"
+            android:background="@drawable/btn_new"
+            android:stateListAnimator="@null"
+            android:onClick="onClickNewOrderButton"
+            android:text="@string/new_schet"
+            android:textColor="#FFFFFF"
+            android:textSize="@dimen/summary_button_text_size"
+            android:layout_weight="1"
+            android:textStyle="bold"
+            android:textAllCaps="false"
+            android:letterSpacing="0.02" />
+
+        <Button
+            android:id="@+id/btnRefresh"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/summary_button_height"
+            android:background="@drawable/btn_refresh"
+            android:stateListAnimator="@null"
+            android:onClick="onClickBtnRefresh"
+            android:text="@string/refresh"
+            android:textColor="#FFFFFF"
+            android:textSize="@dimen/summary_button_text_size"
+            android:layout_weight="1"
+            android:textStyle="bold"
+            android:textAllCaps="false"
+            android:letterSpacing="0.02" />
+
+    </LinearLayout>
+
+    <!-- Table header with premium gradient -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/header_gradient"
+        android:minHeight="40dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:weightSum="6.0">
+
+        <TextView
+            android:id="@+id/tvOrderNum"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="0.65"
+            android:gravity="center_horizontal"
+            android:text="№"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:maxLines="2"
+            android:ellipsize="end" />
+
+        <TextView
+            android:id="@+id/tvStol"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1.4"
+            android:text="Место ▾"
+            android:gravity="center_horizontal"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:maxLines="2"
+            android:ellipsize="end"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?android:attr/selectableItemBackground" />
+
+        <TextView
+            android:id="@+id/tvOtkrit"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1.2"
+            android:text="Открыт ▾"
+            android:gravity="center_horizontal"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:maxLines="2"
+            android:ellipsize="end"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?android:attr/selectableItemBackground" />
+
+        <TextView
+            android:id="@+id/tvZakrit"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="4dp"
+            android:layout_weight="1.2"
+            android:text="Закрыт ▾"
+            android:gravity="center_horizontal"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:maxLines="2"
+            android:ellipsize="end"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?android:attr/selectableItemBackground" />
+
+        <TextView
+            android:id="@+id/tvSumma"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1.55"
+            android:gravity="center_horizontal"
+            android:text="Сумма"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:maxLines="2"
+            android:ellipsize="end" />
+
+    </LinearLayout>
+
+    <!-- RecyclerView with card style -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/ordersListView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:listitem="@layout/orderitem"
+        android:visibility="visible"
+        android:background="#FFFFFF"
+        android:layout_gravity="center_horizontal" />
+
+    <ProgressBar
+        android:id="@+id/progress_circularS"
+        android:visibility="gone"
+        android:layout_gravity="center"
+        android:layout_marginTop="0dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:indeterminateTint="#1565C0" />
+
+</LinearLayout>

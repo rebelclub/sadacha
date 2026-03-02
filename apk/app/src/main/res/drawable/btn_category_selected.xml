@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tanlangan kategoriya buttoni - oq fon, ko'k chegara -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Bosilgan holat -->
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#E3F2FD" />
+            <stroke android:width="2dp" android:color="#1565C0" />
+            <corners android:radius="8dp" />
+        </shape>
+    </item>
+    <!-- Normal holat -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#FFFFFF" />
+            <stroke android:width="2dp" android:color="#1565C0" />
+            <corners android:radius="8dp" />
+        </shape>
+    </item>
+</selector>

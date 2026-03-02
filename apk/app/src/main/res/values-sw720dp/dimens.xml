@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Katta tabletlar uchun (7-10 inchli) -->
+    <dimen name="activity_vertical_margin">24dp</dimen>
+    <dimen name="activity_horizontal_margin">80dp</dimen>
+
+    <dimen name="margin_2dp">4.5dp</dimen>
+    <dimen name="margin_3dp">6.75dp</dimen>
+    <dimen name="margin_4dp">9dp</dimen>
+    <dimen name="margin_6dp">13.5dp</dimen>
+    <dimen name="margin_8dp">18dp</dimen>
+    <dimen name="margin_10dp">22.5dp</dimen>
+    <dimen name="margin_12dp">27dp</dimen>
+    <dimen name="margin_14dp">31.5dp</dimen>
+    <dimen name="margin_15dp">33.75dp</dimen>
+    <dimen name="margin_20dp">45dp</dimen>
+    <dimen name="margin_30dp">67.5dp</dimen>
+    <dimen name="margin_35dp">78.75dp</dimen>
+    <dimen name="margin_40dp">90dp</dimen>
+    <dimen name="margin_45dp">101.25dp</dimen>
+    <dimen name="margin_48dp">108dp</dimen>
+    <dimen name="margin_50dp">110dp</dimen>
+    <dimen name="margin_55dp">123.75dp</dimen>
+    <dimen name="margin_60dp">135dp</dimen>
+    <dimen name="margin_64dp">144dp</dimen>
+    <dimen name="margin_80dp">180dp</dimen>
+    <dimen name="margin_100dp">225dp</dimen>
+    <dimen name="margin_150dp">337.5dp</dimen>
+    <dimen name="margin_120dp">270dp</dimen>
+    <dimen name="margin_180dp">405dp</dimen>
+    <dimen name="margin_200dp">450dp</dimen>
+    <dimen name="margin_220dp">495dp</dimen>
+    <dimen name="margin_250dp">562.5dp</dimen>
+
+    <dimen name="button_height">65dp</dimen>
+    <dimen name="button_margin">30dp</dimen>
+    <dimen name="button_text_size">24sp</dimen>
+    <dimen name="primeryText">22sp</dimen>
+    <dimen name="secondaryText">20sp</dimen>
+    <dimen name="smallText">18sp</dimen>
+    <dimen name="exsmallText">16sp</dimen>
+    <dimen name="esmallText">14sp</dimen>
+    <dimen name="titletext">30dp</dimen>
+    <dimen name="Lagetext">36sp</dimen>
+    <dimen name="dim10dp">20dp</dimen>
+    <dimen name="ToolbarTitleSize">32sp</dimen>
+    <dimen name="dim20dp">40dp</dimen>
+    <dimen name="dim5dp">10dp</dimen>
+    <dimen name="dim15dp">30dp</dimen>
+    <dimen name="image_item_height">240dp</dimen>
+    <dimen name="dim3dp">6dp</dimen>
+    <dimen name="dim13dp">26dp</dimen>
+    <dimen name="dim30dp">60dp</dimen>
+    <dimen name="drawer_header_height">300dp</dimen>
+    <dimen name="listhight">540dp</dimen>
+    <dimen name="listhight2">500dp</dimen>
+
+    <dimen name="stolba1">650sp</dimen>
+    <dimen name="stolba2">700sp</dimen>
+    <dimen name="stolba3">550sp</dimen>
+    <dimen name="stolba4">650sp</dimen>
+
+    <!-- Summary Screen Adaptive Layout Dimensions (Tablets 7-10") -->
+    <dimen name="summary_horizontal_padding">20dp</dimen>
+    <dimen name="summary_vertical_padding">20dp</dimen>
+    <dimen name="summary_title_text_size">36sp</dimen>
+    <dimen name="summary_info_text_size">26sp</dimen>
+    <dimen name="summary_button_text_size">20sp</dimen>
+    <dimen name="summary_header_text_size">18sp</dimen>
+    <dimen name="summary_title_margin_bottom">25dp</dimen>
+    <dimen name="summary_info_margin_bottom">25dp</dimen>
+    <dimen name="summary_buttons_margin_bottom">30dp</dimen>
+    <dimen name="summary_button_width">160dp</dimen>
+    <dimen name="summary_button_height">60dp</dimen>
+    <dimen name="summary_button_margin">8dp</dimen>
+    <dimen name="summary_header_margin_top">15dp</dimen>
+    <dimen name="summary_header_margin_bottom">15dp</dimen>
+    <dimen name="summary_header_cell_padding">12dp</dimen>
+    <dimen name="summary_progress_margin_top">30dp</dimen>
+</resources>

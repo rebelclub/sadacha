@@ -1,0 +1,30 @@
+<resources>
+    <!-- MUHIM: Restoran nomini o'zgartirish uchun RestaurantConfig.java faylini tahrirlang! -->
+    <!-- Bu yerda faqat Android tizimi uchun qoldirilgan (launcher icon nomi) -->
+    <string name="app_name">So\'lim</string>
+    <string name="btn_sign_in">Войти</string>
+    <string name="pasw_hint">Пароль</string>
+    <string name="pasw_shapka">Введите пароль</string>
+    <string name="version">version 4.3.2</string>
+    <string name="created">Created by Xurshidbek: +99893 915 51 01</string>
+
+    <string name="new_schet"> Новый заказ </string>
+    <string name="refresh"> Обновить </string>
+    <string name="id">Id</string>
+    <string name="blud_naim">Наименование блюда </string>
+    <string name="blud_price">Цена</string>
+    <string name="shyot_id">Счет № 0   22.12.2016  15:05</string>
+    <string name="btn_kod"> Код </string>
+    <string name="num">№</string>
+    <string name="blyudo">Блюдо</string>
+    <string name="kol_vo">Кол-во</string>
+    <string name="tsena">   Сумма   </string>
+    <string name="kabina_usluga">За кабину: 30 000   За услуги: 20 000</string>
+    <string name="itogo">Итого:</string>
+    <string name="btn_send">Отправить</string>
+    <string name="search">Искать</string>
+    <string name="comment">Comment</string>
+    <string name="summ">15000</string>
+    <string name="count">2.123</string>
+    <string name="num_new">1</string>
+</resources>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Asosiy tema ranglari -->
+    <color name="colorPrimary">#008577</color>
+    <color name="colorPrimaryDark">#039681</color>
+    <color name="colorAccent">#D81B60</color>
+
+    <!-- Ishlatilayotgan ranglar -->
+    <color name="red">#F44336</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="clZakrit">#fff46294</color>
+    
+    <!-- Tugmalar uchun ranglar -->
+    <color name="btn_new">#B90329D1</color>
+    <color name="btn_new_stroke">#B93054F3</color>
+    <color name="btn_refresh">#D505972A</color>
+    <color name="btn_refresh_stroke">#D509CC3B</color>
+    <color name="btn_sign_in">#94ACA8A8</color>
+    <color name="btn_sign_in_stroke">#ADFFFEFE</color>
+    <color name="btn_otpravit">#2962FF</color>
+    <color name="btn_otpravit_stroke">#1030E9</color>
+    
+    <!-- Ripple effect -->
+    <color name="ripple_effect">#96F1E5</color>
+</resources>
